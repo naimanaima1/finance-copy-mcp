@@ -28,3 +28,12 @@ def test_every_glossary_entry_is_complete():
     for entry in RULES.glossary:
         for key in ("preferred", "meaning", "do_not_confuse_with", "rule"):
             assert entry.get(key), (entry, key)
+
+
+def test_plurals_and_whole_words():
+    from copycheck import _term_pattern
+    assert _term_pattern("fee").search("Pay the fees")
+    assert not _term_pattern("fee").search("Send feedback")
+    assert _term_pattern("entry").search("two entries")
+    assert _term_pattern("tax").search("taxes")
+    assert not _term_pattern("post").search("posted")

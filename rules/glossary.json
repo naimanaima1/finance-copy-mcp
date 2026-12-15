@@ -68,7 +68,9 @@
       "watch": [
         "payroll",
         "HRMS",
-        "IRS"
+        "IRS",
+        "pay run",
+        "withholding"
       ],
       "meaning": "Calculating wages, withholdings and deductions, and paying them. HRMS holds people data; the IRS sets federal tax rules.",
       "do_not_confuse_with": "HRMS (employee profiles, org structure, time and leave) or IRS tax rules.",
@@ -131,7 +133,8 @@
       "watch": [
         "locked period",
         "period lock",
-        "cutoff"
+        "cutoff",
+        "adjusting entry"
       ],
       "meaning": "Cutoff puts each transaction in the right period; a period lock stops changes to a closed period.",
       "do_not_confuse_with": "Archiving or hiding (visual filtering) or Deleting (locked periods need adjusting entries instead).",

@@ -28,7 +28,8 @@
     {
       "term": "audit-ready",
       "rule": "Software alone can't make a company audit-ready. Say it supports audit trails.",
-      "needs": "finance or legal sign-off"
+      "needs": "finance or legal sign-off",
+      "risk": "high"
     },
     {
       "term": "audit-proof",

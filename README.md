@@ -59,6 +59,21 @@ Add this to `claude_desktop_config.json` (Settings, Developer, Edit config), wit
 }
 ```
 
+On Windows, write the path with forward slashes (or doubled backslashes), and give the full path to Python if Claude Desktop can't find it. Run `where python` in Command Prompt to get it:
+
+```json
+{
+  "mcpServers": {
+    "finance-copy": {
+      "command": "C:/Users/you/AppData/Local/Programs/Python/Python312/python.exe",
+      "args": ["C:/Users/you/finance-copy-mcp/server.py"]
+    }
+  }
+}
+```
+
+On a Mac, if the server doesn't start, use the full path from `which python3` as the command.
+
 Restart Claude Desktop, then ask: *"Audit this status badge with finance-copy for an accountant: Done."*
 
 ## Make the rules yours
@@ -86,3 +101,7 @@ To use a different folder, set `RULES_DIR=/path/to/rules`.
 - `tests/` checks every sample string gets its expected verdict and every glossary entry is complete. Run `pytest`.
 
 It shares its engine with [ux-copy-mcp](https://github.com/naimanaima1/ux-copy-mcp), which checks general UI copy.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
