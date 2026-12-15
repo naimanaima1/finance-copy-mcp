@@ -2,6 +2,8 @@
 
 **finance-copy-mcp is an MCP server that checks finance, accounting and payroll UI copy for the wrong term, promises the product can't keep, and the wrong level of detail for the reader.**
 
+![finance-copy-mcp checking finance UI copy and flagging "guaranteed", "instantly" and "GAAP compliant"](docs/demo.gif)
+
 In finance software, one loose word costs trust. "Done" hides items that still need posting. "Reconciled" means something exact to an accountant. "Instant" and "audit-ready" are promises someone has to stand behind. This server gives your AI assistant a finance glossary and a set of copy rules, so it catches those before they ship and tells you which questions to ask your finance or legal lead.
 
 ```text
