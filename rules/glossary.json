@@ -1,0 +1,198 @@
+{
+  "terms": [
+    {
+      "preferred": "General ledger (GL)",
+      "watch": [
+        "ledger",
+        "subledger"
+      ],
+      "meaning": "The complete accounting record of all financial accounts, debits, credits and balances for a business.",
+      "do_not_confuse_with": "Subledger (detailed records for one area like AP, AR, payroll or inventory that roll up into the GL) or Activity log (user or system actions, not accounting entries).",
+      "rule": "Use “general ledger” or “GL” for the authoritative books; name the specific subledger when you mean detailed source records."
+    },
+    {
+      "preferred": "Reconciled",
+      "watch": [
+        "reconciled",
+        "reconcile",
+        "matched",
+        "cleared"
+      ],
+      "meaning": "Two sets of records (such as subledger entries and bank statements) have been compared and every difference explained or resolved.",
+      "do_not_confuse_with": "Matched (two items paired that look alike, without confirming the whole balance or period) or Audit (an independent examination).",
+      "rule": "Say “reconciled” only when discrepancies are accounted for or verified; use “matched” for initial pairing or suggestions."
+    },
+    {
+      "preferred": "Internal controls",
+      "avoid": [
+        "risk protection"
+      ],
+      "meaning": "Policies, workflows, approvals and checks that safeguard assets, prevent errors or fraud, and keep reporting reliable.",
+      "do_not_confuse_with": "Compliance (following external laws and standards) or Auditing (testing and reviewing controls and records).",
+      "rule": "Name the specific control (approval limit, segregation of duties, review sign-off) rather than a vague “risk protection”."
+    },
+    {
+      "preferred": "Audit trail",
+      "watch": [
+        "audit",
+        "activity log",
+        "history"
+      ],
+      "meaning": "A chronological, tamper-evident record of who changed what, when and why.",
+      "do_not_confuse_with": "Activity feed (general user updates) or Audit-ready (never imply software alone makes a company compliant).",
+      "rule": "Describe features as supporting auditability or audit trails; never claim a product guarantees an audit pass."
+    },
+    {
+      "preferred": "GAAP",
+      "watch": [
+        "GAAP",
+        "IFRS"
+      ],
+      "meaning": "Generally Accepted Accounting Principles: the standard rules for preparing financial statements. Varies by jurisdiction (US GAAP vs IFRS).",
+      "do_not_confuse_with": "Tax basis or cash basis accounting, or forecasting (GAAP governs reported history, not projections).",
+      "rule": "Say “US GAAP” when jurisdiction matters; never say a tool “is GAAP” or “makes you GAAP compliant” without context."
+    },
+    {
+      "preferred": "Forecast",
+      "watch": [
+        "forecast",
+        "budget",
+        "estimate"
+      ],
+      "meaning": "A projection of future performance (cash flow, revenue, expenses) from actuals, assumptions and trends.",
+      "do_not_confuse_with": "Budget (an approved plan or target for a period) or Estimate (a rough figure for one outcome).",
+      "rule": "Contrast a forecast (updated outlook) with a budget (planned target) clearly in planning and FP&A copy."
+    },
+    {
+      "preferred": "Payroll",
+      "watch": [
+        "payroll",
+        "HRMS",
+        "IRS"
+      ],
+      "meaning": "Calculating wages, withholdings and deductions, and paying them. HRMS holds people data; the IRS sets federal tax rules.",
+      "do_not_confuse_with": "HRMS (employee profiles, org structure, time and leave) or IRS tax rules.",
+      "rule": "Keep HRMS for people data, payroll for pay runs and withholdings, and IRS for federal tax rules; never blend them into one label."
+    },
+    {
+      "preferred": "Accounts payable (AP)",
+      "watch": [
+        "accounts payable",
+        "expenses",
+        "purchase order"
+      ],
+      "meaning": "Money a business owes suppliers for goods or services received on credit.",
+      "do_not_confuse_with": "Expenses (costs in a period, however paid) or Purchase orders (commitments to buy, not yet a payable invoice).",
+      "rule": "Use AP or bills for money owed to suppliers; keep open bills distinct from approved POs and settled payments."
+    },
+    {
+      "preferred": "Accounts receivable (AR)",
+      "watch": [
+        "accounts receivable",
+        "revenue",
+        "cash collected"
+      ],
+      "meaning": "Money customers owe a business for goods or services delivered on credit.",
+      "do_not_confuse_with": "Revenue (income earned under accounting rules) or Cash collected (money actually received).",
+      "rule": "Keep invoices and receivables distinct from recognized revenue and cash received; label status as Open, Overdue, Partially paid or Paid."
+    },
+    {
+      "preferred": "Invoice or bill",
+      "watch": [
+        "receipt",
+        "quote"
+      ],
+      "meaning": "An itemized request for payment: an invoice from the seller's side, a bill from the buyer's side.",
+      "do_not_confuse_with": "Receipt (proof of a payment already made) or Quote (a proposed price before the work is final).",
+      "rule": "Match the name to the reader's role (customer invoice vs vendor bill), and never call an unpaid bill a receipt."
+    },
+    {
+      "preferred": "Month-end close",
+      "watch": [
+        "closing the books",
+        "month-end close"
+      ],
+      "meaning": "Verifying, adjusting, reconciling and locking the records for an accounting month.",
+      "do_not_confuse_with": "Day-to-day bookkeeping or the annual audit.",
+      "rule": "Name the exact stage (reconciling, posting accruals, reviewing, locking the period) rather than calling every edit “closing the books”."
+    },
+    {
+      "preferred": "Accrual",
+      "watch": [
+        "accrued",
+        "accrual"
+      ],
+      "meaning": "Recording revenue when earned or expenses when incurred, even before cash moves.",
+      "do_not_confuse_with": "Cash payment or receipt (money actually moving) or Prepaid expense.",
+      "rule": "Say accrued when timing differs from cash; never treat an unpaid accrued expense as cash already spent."
+    },
+    {
+      "preferred": "Period lock",
+      "watch": [
+        "locked period",
+        "period lock",
+        "cutoff"
+      ],
+      "meaning": "Cutoff puts each transaction in the right period; a period lock stops changes to a closed period.",
+      "do_not_confuse_with": "Archiving or hiding (visual filtering) or Deleting (locked periods need adjusting entries instead).",
+      "rule": "Say clearly what happens when a period is open, in review or locked, and name adjusting entries for corrections after close."
+    },
+    {
+      "preferred": "Variance",
+      "watch": [
+        "variance",
+        "discrepancy"
+      ],
+      "meaning": "The difference between a baseline (budget, forecast, prior period) and actual results.",
+      "do_not_confuse_with": "Discrepancy or error (a mismatch in records) or Trend (direction over several periods).",
+      "rule": "Always say what is compared with what (Actual vs Budget) and whether the number is favorable or unfavorable."
+    },
+    {
+      "preferred": "Run rate and burn rate",
+      "watch": [
+        "run rate",
+        "burn rate",
+        "runway"
+      ],
+      "meaning": "Run rate projects current pace over a longer period; burn rate is how fast a business uses net cash.",
+      "do_not_confuse_with": "Variance (a point-in-time gap vs plan) or Cash balance (cash on hand now).",
+      "rule": "Give the timeframe (monthly burn, annualized run rate) and the assumptions, so a projection isn't read as a promise."
+    },
+    {
+      "preferred": "Available balance",
+      "watch": [
+        "balance",
+        "current balance",
+        "ledger balance"
+      ],
+      "meaning": "Available balance is what can be spent or moved now; current or ledger balance can include pending items.",
+      "do_not_confuse_with": "Current or ledger balance.",
+      "rule": "Name which balance you mean every time. Starter rule: review with a finance lead."
+    },
+    {
+      "preferred": "Posted",
+      "watch": [
+        "pending",
+        "processing",
+        "posted",
+        "settled"
+      ],
+      "meaning": "Pending: started, not final. Processing: being handled by a bank or network. Posted: recorded to the account. Settled: funds have moved for good.",
+      "do_not_confuse_with": "Each other. These four states are not interchangeable.",
+      "rule": "Use the exact state and say what happens next and when. Starter rule: review with a finance lead."
+    },
+    {
+      "preferred": "Fee",
+      "watch": [
+        "fee",
+        "charge",
+        "interest",
+        "APR",
+        "APY"
+      ],
+      "meaning": "Fee: a set amount for a service. Charge: any amount billed. Interest: the cost of borrowing. APR: yearly borrowing cost. APY: yearly earnings with compounding.",
+      "do_not_confuse_with": "Each other. APR is for borrowing and APY is for earning.",
+      "rule": "Name the exact cost, its amount and when it applies. Starter rule: review with a finance or legal lead."
+    }
+  ]
+}

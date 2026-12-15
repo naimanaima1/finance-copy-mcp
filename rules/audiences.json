@@ -1,0 +1,32 @@
+{
+  "audiences": [
+    {
+      "id": "cfo",
+      "name": "CFO (executive finance)",
+      "lead_with": "Strategic impact, cash and margin visibility, capital efficiency, risk posture and decision speed.",
+      "tone": "Crisp, executive, outcome-first. Comfortable with cash flow, runway, variance, forecast, unit economics and controls.",
+      "avoid": "Step-by-step UI detail, low-level bookkeeping mechanics, or promising financial outcomes."
+    },
+    {
+      "id": "accountant_auditor",
+      "name": "Accountant or auditor",
+      "lead_with": "Precision, traceability, accounting logic, cutoff and period accuracy, and defensibility.",
+      "tone": "Exact, neutral, unambiguous. Distinguish GL vs subledger, accrual vs cash, reconciled vs unreconciled, audit trail vs summary log.",
+      "avoid": "Marketing fluff, loose synonyms for accounting states, or implying a tool replaces professional judgment or audit sign-off."
+    },
+    {
+      "id": "small_finance_team",
+      "name": "Small finance team (bookkeeper, controller, ops lead)",
+      "lead_with": "Time saved, fewer manual handoffs, clear next actions and obvious error prevention.",
+      "tone": "Practical, reassuring, direct. Plain English with clear financial nouns so people know what happened and what to do next.",
+      "avoid": "Heavy jargon without context, intimidating compliance language, or vague status labels like “Done” when items still need review."
+    },
+    {
+      "id": "payroll_hrms",
+      "name": "Payroll and HRMS users (HR ops, people lead, payroll admin)",
+      "lead_with": "Clean boundaries between employee records, pay runs, deductions and benefits, and tax filing deadlines.",
+      "tone": "Clear, structured, action-safe. Say who is affected (employees, contractors, pay period) and flag time-sensitive cutoffs.",
+      "avoid": "Blending HRMS, payroll and IRS rules, or framing prompts as legal or tax advice."
+    }
+  ]
+}

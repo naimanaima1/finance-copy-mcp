@@ -1,0 +1,59 @@
+{
+  "claims": [
+    {
+      "term": "guaranteed",
+      "rule": "Don't promise an outcome the product can't control.",
+      "needs": "product, finance or legal sign-off"
+    },
+    {
+      "term": "instant",
+      "rule": "Payments and transfers rarely complete instantly in every case. Give the real timing.",
+      "needs": "product sign-off on timing"
+    },
+    {
+      "term": "instantly",
+      "rule": "Payments and transfers rarely complete instantly in every case. Give the real timing.",
+      "needs": "product sign-off on timing"
+    },
+    {
+      "term": "tax-deductible",
+      "rule": "This is tax advice.",
+      "needs": "tax or legal sign-off"
+    },
+    {
+      "term": "audited",
+      "rule": "Say audited only when an independent audit actually happened.",
+      "needs": "finance sign-off"
+    },
+    {
+      "term": "audit-ready",
+      "rule": "Software alone can't make a company audit-ready. Say it supports audit trails.",
+      "needs": "finance or legal sign-off"
+    },
+    {
+      "term": "audit-proof",
+      "rule": "Nothing is audit-proof. Say it supports audit trails.",
+      "needs": "finance or legal sign-off"
+    },
+    {
+      "term": "GAAP compliant",
+      "rule": "A tool can support GAAP reporting; it can't make a company compliant.",
+      "needs": "finance or legal sign-off"
+    },
+    {
+      "term": "compliant",
+      "rule": "Name the standard and what the product does toward it.",
+      "needs": "legal or compliance sign-off"
+    },
+    {
+      "term": "risk-free",
+      "rule": "Don't promise there is no risk.",
+      "needs": "legal sign-off"
+    },
+    {
+      "term": "no fees",
+      "rule": "Check every fee, including third-party ones, before saying there are none.",
+      "needs": "finance sign-off"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "ui_patterns": [
+    {
+      "surface": "any",
+      "rule": "Applies to all copy.",
+      "ban": [
+        "simply",
+        "please note",
+        "in order to",
+        "click here",
+        "utilize"
+      ],
+      "ban_reason": "Cut filler and vague link text. Say the plain thing."
+    },
+    {
+      "surface": "primary_button",
+      "rule": "Verb plus a clear outcome, e.g. “Approve bill”, “Send payment”.",
+      "max_words": 3,
+      "no_exclamation": true,
+      "ban": [
+        "submit",
+        "ok",
+        "click",
+        "yes",
+        "no",
+        "continue"
+      ],
+      "ban_reason": "A button says exactly what happens to the money or record when you press it."
+    },
+    {
+      "surface": "destructive_modal",
+      "rule": "Say what will happen, whether it can be undone, and what it affects (amount, period, people).",
+      "max_words": 40,
+      "no_exclamation": true,
+      "ban": [
+        "are you sure"
+      ],
+      "ban_reason": "Say what happens instead of asking if they're sure."
+    },
+    {
+      "surface": "status_badge",
+      "rule": "Name the state, not the next action. Use the exact accounting state.",
+      "max_words": 2,
+      "no_exclamation": true,
+      "ban": [
+        "done",
+        "finished",
+        "ok",
+        "complete"
+      ],
+      "ban_reason": "Vague states hide items that still need review or posting. Use Posted, Reconciled, Paid or another exact state."
+    },
+    {
+      "surface": "table_header",
+      "rule": "Name the exact metric and its basis, e.g. “Actual vs budget”, “Open AR”.",
+      "max_words": 4,
+      "no_exclamation": true,
+      "ban": [
+        "total",
+        "amount",
+        "number"
+      ],
+      "ban_reason": "Say which total or amount: of what, for which period."
+    },
+    {
+      "surface": "helper_text",
+      "rule": "Explain one thing: what to enter, or what happens next and when.",
+      "max_words": 25,
+      "no_exclamation": true
+    },
+    {
+      "surface": "error_message",
+      "rule": "Say what happened, what it affects, and the next step. Say whether money moved.",
+      "max_words": 35,
+      "no_exclamation": true,
+      "ban": [
+        "invalid",
+        "illegal",
+        "fatal",
+        "you failed",
+        "error code"
+      ],
+      "ban_reason": "Don't blame the reader or show system words. Say what to fix."
+    },
+    {
+      "surface": "empty_state",
+      "rule": "Say what will appear here and how to add or import the first one.",
+      "max_words": 25,
+      "no_exclamation": true,
+      "ban": [
+        "nothing here",
+        "no data"
+      ],
+      "ban_reason": "Tell people what belongs here and how to start."
+    },
+    {
+      "surface": "banner",
+      "rule": "Lead with what changed or what is at risk, then the date and the action.",
+      "max_words": 30,
+      "no_exclamation": true
+    },
+    {
+      "surface": "confirmation",
+      "rule": "State the outcome in past tense and when money moves, e.g. “Payment scheduled for May 3”.",
+      "max_words": 10,
+      "no_exclamation": true
+    }
+  ]
+}

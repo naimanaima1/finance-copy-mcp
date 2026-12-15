@@ -1,0 +1,59 @@
+{
+  "strings": [
+    {
+      "surface": "primary_button",
+      "copy": "Approve bill",
+      "expect": "pass"
+    },
+    {
+      "surface": "primary_button",
+      "copy": "Submit",
+      "expect": "fix"
+    },
+    {
+      "surface": "status_badge",
+      "copy": "Done",
+      "expect": "fix"
+    },
+    {
+      "surface": "status_badge",
+      "copy": "Reconciled",
+      "expect": "check"
+    },
+    {
+      "surface": "confirmation",
+      "copy": "Your transfer is guaranteed to arrive instantly!",
+      "expect": "fix"
+    },
+    {
+      "surface": "confirmation",
+      "copy": "Payment scheduled for May 3",
+      "expect": "pass"
+    },
+    {
+      "surface": "table_header",
+      "copy": "Total",
+      "expect": "fix"
+    },
+    {
+      "surface": "table_header",
+      "copy": "Actual vs budget",
+      "expect": "check"
+    },
+    {
+      "surface": "any",
+      "copy": "Our platform makes you GAAP compliant and audit-ready.",
+      "expect": "fix"
+    },
+    {
+      "surface": "error_message",
+      "copy": "We couldn't send this payment. No money left your account. Check the routing details and try again.",
+      "expect": "pass"
+    },
+    {
+      "surface": "destructive_modal",
+      "copy": "Are you sure?",
+      "expect": "fix"
+    }
+  ]
+}
